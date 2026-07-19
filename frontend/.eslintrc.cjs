@@ -38,12 +38,7 @@ module.exports = {
     'import/no-extraneous-dependencies': [
       'error',
       {
-        devDependencies: [
-          '**/*.test.{ts,tsx}',
-          '**/*.config.{ts,js}',
-          'src/test/**',
-          'e2e/**',
-        ],
+        devDependencies: ['**/*.test.{ts,tsx}', '**/*.config.{ts,js}', 'src/test/**', 'e2e/**'],
       },
     ],
   },
