@@ -1,0 +1,28 @@
+# --- Backend (Maven/Java) ---
+backend/target
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- Node (racine + frontend) ---
+node_modules
+dist
+dist-ssr
+.vite
+playwright-report
+test-results
+coverage
+
+# --- Claude Code (config locale) ---
+.claude
+
+# --- IDE ---
+.idea
+.vscode
+*.iml
+.DS_Store
+
+# --- Env ---
+.env
+.env.local
+*.env
