@@ -55,7 +55,12 @@ ciblée sur les produits les plus scannés une fois l'audience établie.
 - **Testeurs / QA** : plans de test, fiabilité OCR, conflits de versions. 
   Utilisent Context7 pour la documentation à jour des frameworks de test 
   (JUnit 5, Mockito, Testcontainers, Vitest, React Testing Library, Playwright).
-- **UX/UI Designer** : parcours, maquettes, lisibilité des deux notes.
+- **UX/UI Designer** : parcours, maquettes, lisibilité des deux notes. 
+  S'appuie systématiquement sur les skills disponibles dans 
+  `frontend/.claude/skills/` (`ui-ux-pro-max`, `design-system`, `ui-styling`, 
+  `design`, `brand`) pour les décisions de structure UI, palette, typographie, 
+  composants et cohérence visuelle — plutôt que d'improviser des choix de 
+  design non sourcés.
 - **Référent Data/Nutrition** : valide la base scientifique des seuils.
 
 ---
