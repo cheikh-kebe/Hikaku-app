@@ -22,7 +22,8 @@ module.exports = {
       typescript: { alwaysTryTypes: true },
     },
   },
-  ignorePatterns: ['dist', 'node_modules', 'coverage', 'playwright-report'],
+  // Exclude config files so typed parsing (parserOptions.project) doesn't try to include them
+  ignorePatterns: ['dist', 'node_modules', 'coverage', 'playwright-report', '.eslintrc.cjs'],
   rules: {
     'react/react-in-jsx-scope': 'off',
     'react/jsx-filename-extension': ['error', { extensions: ['.tsx'] }],
@@ -38,12 +39,7 @@ module.exports = {
     'import/no-extraneous-dependencies': [
       'error',
       {
-        devDependencies: [
-          '**/*.test.{ts,tsx}',
-          '**/*.config.{ts,js}',
-          'src/test/**',
-          'e2e/**',
-        ],
+        devDependencies: ['**/*.test.{ts,tsx}', '**/*.config.{ts,js}', 'src/test/**', 'e2e/**'],
       },
     ],
   },
